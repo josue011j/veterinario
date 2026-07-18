@@ -1,10 +1,8 @@
-/* General */
 .root {
     -fx-font-family: "Segoe UI", "Arial", sans-serif;
     -fx-background-color: #f4f6f9;
 }
 
-/* Header */
 .header {
     -fx-background-color: #2c3e50;
     -fx-background-radius: 8;
@@ -15,20 +13,17 @@
     -fx-font-weight: bold;
 }
 
-/* Footer */
 .footer {
     -fx-background-color: #ecf0f1;
     -fx-background-radius: 8;
 }
 
-/* Labels */
 .label {
     -fx-font-size: 14px;
     -fx-text-fill: #34495e;
     -fx-font-weight: 600;
 }
 
-/* TextFields */
 .text-field {
     -fx-background-color: white;
     -fx-border-color: #bdc3c7;
@@ -44,7 +39,6 @@
     -fx-effect: dropshadow(three-pass-box, rgba(52, 152, 219, 0.3), 5, 0, 0, 1);
 }
 
-/* ComboBox */
 .combo-box {
     -fx-background-color: white;
     -fx-border-color: #bdc3c7;
@@ -59,7 +53,6 @@
     -fx-border-color: #3498db;
 }
 
-/* TextArea */
 .text-area {
     -fx-background-color: white;
     -fx-border-color: #bdc3c7;
@@ -79,7 +72,6 @@
     -fx-background-radius: 5;
 }
 
-/* DatePicker */
 .date-picker {
     -fx-background-color: white;
     -fx-border-color: #bdc3c7;
@@ -93,7 +85,6 @@
     -fx-border-color: #3498db;
 }
 
-/* Buttons - Primary (Registrar) */
 .btn-primary {
     -fx-background-color: #27ae60;
     -fx-text-fill: white;
@@ -112,7 +103,6 @@
     -fx-background-color: #1e8449;
 }
 
-/* Buttons - Secondary (Limpiar) */
 .btn-secondary {
     -fx-background-color: #e74c3c;
     -fx-text-fill: white;
@@ -131,7 +121,6 @@
     -fx-background-color: #a93226;
 }
 
-/* BorderPane padding */
 .border-pane {
     -fx-background-color: #f4f6f9;
 }
